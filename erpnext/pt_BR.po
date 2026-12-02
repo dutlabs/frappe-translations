@@ -19580,7 +19580,7 @@ msgstr "Usuário Permitido do Frappe CRM"
 
 #: erpnext/crm/frappe_crm_api.py:182
 msgid "Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext."
-msgstr "A sincronização de dados do Frappe CRM não está habilitada no Dut ERP. Contate o Gerente do Sistema do Dut ERP."
+msgstr "A sincronização de dados do Frappe CRM não está habilitada no Dut ERP. Contate o Administrador do Sistema do Dut ERP."
 
 #: erpnext/setup/install.py:248
 msgid "Frappe School"
@@ -30978,7 +30978,7 @@ msgstr "Somente um Lançamento de Fechamento de PDV com status Falhou pode ser r
 
 #: erpnext/stock/report/stock_ledger_entries_of_cancelled_vouchers/stock_ledger_entries_of_cancelled_vouchers.py:209
 msgid "Only a Stock Manager or System Manager can repair Stock Ledger Entries"
-msgstr "Apenas um Gerente de Estoque ou Gerente do Sistema pode reparar os Lançamentos no Razão de Estoque"
+msgstr "Apenas um Gerente de Estoque ou Administrador do Sistema pode reparar os Lançamentos no Razão de Estoque"
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.py:1548
 msgid "Only a submitted Delivery Note can be closed or reopened"
@@ -54804,7 +54804,7 @@ msgstr "O usuário não aplicou a regra na fatura {0}"
 
 #: erpnext/crm/frappe_crm_api.py:194
 msgid "User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext."
-msgstr "O usuário não tem permissão para sincronizar dados do Frappe CRM no Dut ERP. Entre em contato com o Gerente do Sistema do Dut ERP."
+msgstr "O usuário não tem permissão para sincronizar dados do Frappe CRM no Dut ERP. Entre em contato com o Administrador do Sistema do Dut ERP."
 
 #: erpnext/setup/doctype/employee/employee.py:198
 #, python-brace-format
