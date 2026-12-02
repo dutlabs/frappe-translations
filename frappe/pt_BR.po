@@ -33427,7 +33427,7 @@ msgstr "itálico"
 
 #: frappe/templates/signup.html:11 frappe/www/login.html:10
 msgid "jane@example.com"
-msgstr "fulana@exemplo.com"
+msgstr "nome.sobrenome"
 
 #: frappe/public/js/frappe/utils/pretty_date.js:48
 msgid "just now"
