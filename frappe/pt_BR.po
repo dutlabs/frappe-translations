@@ -31091,7 +31091,7 @@ msgstr "Quer discutir?"
 #. Option for the 'Address Type' (Select) field in DocType 'Address'
 #: frappe/contacts/doctype/address/address.json:47
 msgid "Warehouse"
-msgstr "Armazém"
+msgstr "Depósito"
 
 #. Option for the 'Style' (Select) field in DocType 'Workflow State'
 #: frappe/workflow/doctype/workflow_state/workflow_state.json:37

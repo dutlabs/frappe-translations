@@ -463,7 +463,7 @@ msgstr "Limpar"
 
 #: insights/insights/doctype/insights_table_v3/insights_table_v3.js:13
 msgid "Clear Warehouse Data"
-msgstr "Limpar Dados do Armazém"
+msgstr "Limpar Dados do Depósito"
 
 #. Option for the 'Database Type' (Select) field in DocType 'Insights Data
 #. Source v3'
@@ -1342,7 +1342,7 @@ msgstr "Tarefa de importação foi enfileirada"
 
 #: insights/insights/doctype/insights_table_v3/insights_table_v3.js:6
 msgid "Import to Warehouse"
-msgstr "Importar para Armazém"
+msgstr "Importar para Depósito"
 
 #: frontend/src2/workbook/WorkbookTemplates.vue:197
 msgid "Imported"
@@ -3124,7 +3124,7 @@ msgstr "Este painel foi editado no seu site. Atualizar substitui o conteúdo com
 
 #: insights/insights/doctype/insights_table_v3/insights_table_v3.js:15
 msgid "This will delete all warehouse data for <b>{0}</b> and reset the sync bookmark. Are you sure?"
-msgstr "Isso apagará todos os dados do armazém para <b>{0}</b> e redefinirá o marcador de sincronização. Tem certeza?"
+msgstr "Isso apagará todos os dados do depósito para <b>{0}</b> e redefinirá o marcador de sincronização. Tem certeza?"
 
 #. Option for the 'Week Starts On' (Select) field in DocType 'Insights
 #. Settings'
@@ -3409,7 +3409,7 @@ msgstr "Ver SQL"
 
 #: insights/insights/doctype/insights_table_v3/insights_table_v3.js:22
 msgid "Warehouse data cleared"
-msgstr "Dados do Armazém limpos"
+msgstr "Dados do depósito limpos"
 
 #. Option for the 'Week Starts On' (Select) field in DocType 'Insights
 #. Settings'
@@ -3464,7 +3464,7 @@ msgstr "Mapa-Múndi"
 #. Job'
 #: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
 msgid "Write Python code to fetch and transform data. Available globals:<br>• client: API client for the selected data source<br>• table: Write data to warehouse. Methods: insert(data, overwrite=False)<br>• state: Persist data between runs. Methods: get(key, default=None), set(key, value), delete(key), clear()<br>• secrets: Access secret keys. Methods: get(key)<br>• log(message): Log execution messages"
-msgstr "Escreva código Python para buscar e transformar dados. Globais disponíveis:<br>• client: Cliente de API para a fonte de dados selecionada<br>• table: Gravar dados no warehouse. Métodos: insert(data, overwrite=False)<br>• state: Persistir dados entre as execuções. Métodos: get(key, default=None), set(key, value), delete(key), clear()<br>• secrets: Acessar chaves secretas. Métodos: get(key)<br>• log(message): Registrar mensagens de execução"
+msgstr "Escreva código Python para buscar e transformar dados. Globais disponíveis:<br>• client: Cliente de API para a fonte de dados selecionada<br>• table: Gravar dados no depósito. Métodos: insert(data, overwrite=False)<br>• state: Persistir dados entre as execuções. Métodos: get(key, default=None), set(key, value), delete(key), clear()<br>• secrets: Acessar chaves secretas. Métodos: get(key)<br>• log(message): Registrar mensagens de execução"
 
 #: frontend/src2/query/components/UnionSelectorDialog.vue:143
 msgid "Yes"
