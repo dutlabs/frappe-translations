@@ -17327,7 +17327,7 @@ msgstr "aqui"
 
 #: lms/templates/signup-form.html:27
 msgid "jane@example.com"
-msgstr "e-mail ou nome.sobrenome"
+msgstr "seu.email@exemplo.com"
 
 #: frontend/src/components/Settings/EmailAccount/emailAccounts.ts:163
 msgid "johndoe@example.com"
