@@ -53281,7 +53281,7 @@ msgstr "seu aplicativo"
 #: frappe/templates/signup.html:15 frappe/www/login.html:16
 #: frappe/www/login.html:164 frappe/www/login.html:191
 msgid "jane@example.com"
-msgstr "fulana@exemplo.com"
+msgstr "e-mail ou nome.sobrenome"
 
 #: frappe/public/js/frappe/utils/pretty_date.js:48
 msgid "just now"
